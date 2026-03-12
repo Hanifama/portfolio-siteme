@@ -132,15 +132,19 @@ export default function Hero() {
           </h1>
 
           {/* IMAGE */}
-          <Image
-            ref={heroImage as any}
-            src="/Assets/images/picture.png"
-            alt="Harist"
-            width={520}
-            height={520}
-            className="relative z-10 mt-40 md:mt-0 -mb-20 md:-mb-40 drop-shadow-[0_30px_60px_rgba(0,0,0,0.35)] opacity-0"
+          <div
+            ref={heroImage}
+            className="relative z-10 mt-40 md:mt-0 -mb-20 md:-mb-60 drop-shadow-[0_30px_60px_rgba(0,0,0,0.35)] opacity-0"
             style={{ transition: "all 1.5s ease-out" }}
-          />
+          >
+            <Image
+              src="/Assets/images/picture.png"
+              alt="Harist"
+              width={520}
+              height={520}
+              className="w-full h-auto"
+            />
+          </div>
 
           {/* INFO LEFT */}
           <div
