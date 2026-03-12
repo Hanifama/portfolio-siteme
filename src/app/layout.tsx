@@ -1,6 +1,5 @@
 import { Bebas_Neue, Poppins, Allura } from "next/font/google";
 import "./globals.css";
-import Head from "next/head";
 
 const bebas = Bebas_Neue({
   subsets: ["latin"],
@@ -20,6 +19,12 @@ const allura = Allura({
   variable: "--font-script",
 });
 
+export const metadata = {
+  title: "Harist Fadlilah | Fullstack Developer",
+  description: "Portfolio Harist Fadlilah - Fullstack Developer",
+  icons: "/favicon.ico",
+};
+
 export default function RootLayout({
   children,
 }: {
@@ -27,15 +32,6 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <Head>
-        <title>Harist Fadlilah | Fullstack Developer</title>
-        <link rel="icon" href="/favicon.ico" />
-        <meta
-          name="description"
-          content="Portfolio Harist Fadlilah - Fullstack Developer"
-        />
-      </Head>
-
       <body
         className={`${bebas.variable} ${poppins.variable} ${allura.variable}`}
       >
