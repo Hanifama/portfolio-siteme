@@ -122,7 +122,7 @@ export default function Hero() {
           {/* DEVELOPER */}
           <h1
             ref={text2}
-            className="font-heading absolute md:fixed top-[80px] md:top-[170px] right-0 md:right-[380px] text-[24px] md:text-[50px] tracking-[0.25em] text-[#3a332c]/20 select-none opacity-0"
+            className="font-heading absolute md:fixed top-[80px] md:top-[170px] right-0 md:right-[300px] text-[24px] md:text-[50px] tracking-[0.25em] text-[#3a332c]/20 select-none opacity-0"
             style={{
               transition: "all 1.5s ease-out",
               transform: "translateX(50px)",
