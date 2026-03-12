@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import Image from "next/image";
 
 export default function About() {
   const aboutSection = useRef<HTMLElement | null>(null);
@@ -97,7 +98,8 @@ export default function About() {
               transform: "translateY(30px)",
             }}
           >
-            "Desain bukan sekadar tampilan, tapi bagaimana ia bekerja."
+            &quot;Desain bukan sekadar tampilan, tapi bagaimana ia
+            bekerja.&quot;
           </h2>
 
           <p
@@ -125,9 +127,11 @@ export default function About() {
           }}
         >
           <div className="relative overflow-hidden rounded-2xl w-full max-w-xs mx-auto">
-            <img
+            <Image
               src="/Assets/images/picture-about.jpg"
               alt="About"
+              width={400}
+              height={500}
               className="w-full h-auto object-cover rounded-2xl"
             />
 

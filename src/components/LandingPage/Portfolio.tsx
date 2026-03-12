@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { portfolioData } from "@/data/portfolio";
 import { FiArrowRight } from "react-icons/fi";
+import Image from "next/image";
 
 export default function Portfolio() {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
@@ -48,11 +49,13 @@ export default function Portfolio() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-start">
           {/* IMAGE LEFT */}
           <div className="relative md:sticky md:top-32">
-            <div className="rounded-2xl bg-[#f3ece4]/60 backdrop-blur-sm border border-[#e5ded6] p-6 ">
-              <img
+            <div className="relative w-full h-[260px] md:h-[520px] transition duration-500">
+              <Image
                 src={image}
                 alt="Portfolio preview"
-                className="w-full h-[260px] md:h-[520px] object-contain transition duration-500"
+                fill
+                style={{ objectFit: "contain" }}
+                className="rounded-lg"
               />
             </div>
           </div>

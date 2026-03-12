@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import Image from "next/image";
 
 export default function Hero() {
   const heroSection = useRef<HTMLElement | null>(null);
@@ -131,11 +132,13 @@ export default function Hero() {
           </h1>
 
           {/* IMAGE */}
-          <img
-            ref={heroImage}
+          <Image
+            ref={heroImage as any}
             src="/Assets/images/picture.png"
             alt="Harist"
-            className="w-[520px] md:w-[500px] relative z-10 mt-40 md:mt-0 -mb-20 md:-mb-40 drop-shadow-[0_30px_60px_rgba(0,0,0,0.35)] opacity-0"
+            width={520}
+            height={520}
+            className="relative z-10 mt-40 md:mt-0 -mb-20 md:-mb-40 drop-shadow-[0_30px_60px_rgba(0,0,0,0.35)] opacity-0"
             style={{ transition: "all 1.5s ease-out" }}
           />
 

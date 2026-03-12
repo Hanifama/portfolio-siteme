@@ -6,6 +6,8 @@ export default function Footer() {
   const footerRef = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(false);
 
+  const currentYear = new Date().getFullYear();
+
   useEffect(() => {
     const el = footerRef.current;
     if (!el) return;
@@ -34,8 +36,8 @@ export default function Footer() {
             visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
           }`}
         >
-          "Menciptakan pengalaman digital yang bersih dan elegan, satu proyek
-          pada satu waktu."
+          &quot;Menciptakan pengalaman digital yang bersih dan elegan, satu
+          proyek pada satu waktu.&quot;
         </p>
 
         {/* DIVIDER */}
@@ -44,7 +46,7 @@ export default function Footer() {
             visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
           }`}
         >
-          <p>© 2025 Haristfh. Semua hak dilindungi.</p>
+          <p>© {currentYear} Harist Fadlilah. Seluruh hak cipta dilindungi.</p>
 
           <div className="flex items-center gap-4">
             {/* LINK Linkedin */}
